@@ -1,6 +1,6 @@
 import React, { useState, useRef } from "react";
 import emailjs from "@emailjs/browser";
-import axios from "axios";
+// import axios from "axios";
 import { IoIosSend } from "react-icons/io";
 import { BiLogoGmail } from "react-icons/bi";
 import { RiPhoneLine } from "react-icons/ri";
