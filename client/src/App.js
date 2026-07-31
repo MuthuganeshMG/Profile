@@ -6,7 +6,7 @@ import Projects from "./components/Projects";
 import Footer from "./components/Footer";
 import { ThemeProvider } from "./context/ThemeContext";
 import Skills from "./components/Skills";
-import Messages from "./components/Messages";
+// import Messages from "./components/Messages";
 import Contact from "./components/Contact";
 import CertificationCarousel from "./components/CertificationCarousel";
 
